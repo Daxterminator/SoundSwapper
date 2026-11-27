@@ -1,0 +1,32 @@
+SOUND SWAPPER {VERSION}  -  sostituisci i suoni di R.E.P.O.
+
+INSTALLAZIONE
+1. Estrai lo zip in una cartella (non usare il programma dall'interno dello zip).
+   Se hai una versione piu' vecchia, cancellala: la versione e' scritta nel nome della cartella.
+2. In r2modman, nel profilo con cui giochi, installa dalla sezione "Online":
+   BepInExPack e loaforcsSoundAPI.
+3. Apri SoundSwapper.exe: nella Home trascina il pacchetto di suoni (.zip) che hai ricevuto
+   e premi Conferma. Le tre righe della Home diventano verdi.
+4. Avvia il gioco con "Start modded" da quel profilo.
+
+VOLUME IN GIOCO
+Menu di REPOConfig > "SoundSwapper Volume": un cursore per ogni suono sostituito.
+"Reset To Default" (in cima alla pagina della mod) li riporta tutti a 0.
+
+PER TORNARE AI SUONI ORIGINALI
+Home > "Rimuovi i suoni". Il gioco non viene mai modificato.
+
+SE NON CAMBIA NULLA
+Home > "Controlla l'installazione" > "Copia il report" e mandalo a chi ti ha dato il pacchetto.
+
+AVVISO DI WINDOWS
+Alla prima apertura Windows puo' mostrare "Windows ha protetto il PC" perche' il programma
+non e' firmato. Clicca "Ulteriori informazioni" e poi "Esegui comunque".
+
+PER CHI CREA I SUONI
+- Libreria: galleria con Mostri, Oggetti di valore, Livelli e mappe, Varie (oppure la vista Elenco).
+  Scegli un suono, ascolta l'originale, scegli il tuo file, regola il taglio, Applica:
+  il suono si installa da solo nel gioco.
+- Esporta: crea lo zip da passare agli altri (la versione e' la data di esportazione).
+- Importando un pacchetto puoi sostituire il tuo progetto con quello ricevuto, oppure unirli:
+  per ogni suono vince la modifica piu' recente.

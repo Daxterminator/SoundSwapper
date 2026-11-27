@@ -1,0 +1,13 @@
+# ambiente Python e file generati dalla build (si ricreano con build.py)
+.venv/
+build/
+dist/
+__pycache__/
+*.spec
+*.log
+
+# mod del volume: file compilati e DLL di gioco/BepInEx (servono solo per compilare, non si pubblicano)
+plugin/lib/
+plugin/bin/
+plugin/obj/
+assets/plugin/
